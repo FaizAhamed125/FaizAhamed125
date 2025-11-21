@@ -65,6 +65,3 @@
 
 ---
 
-## 🌐 Connect With Me
-**LinkedIn:**  
-🔗 https://www.linkedin.com/in/faiz-ahamed-shaik-478243314
